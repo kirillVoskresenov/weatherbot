@@ -51,7 +51,7 @@ def send_weather():
 
 if __name__ == '__main__':
     scheduler = BlockingScheduler(timezone=pytz.timezone('Europe/Moscow'))
-    scheduler.add_job(send_weather, 'cron', hour=00, minute=2)
+    scheduler.add_job(send_weather, 'cron', hour=8, minute=30)
     logging.info("Бот запущен. Отправка в 8:00 по Москве.")
     try:
         scheduler.start()
